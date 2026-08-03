@@ -24,3 +24,6 @@ Connection: keep-alive
 Keep-Alive: timeout=5
 
 {"status":"ok"}
+
+
+<img width="1852" height="901" alt="image" src="https://github.com/user-attachments/assets/28159e53-f9b2-4385-b875-c6ebbcba0c76" />
